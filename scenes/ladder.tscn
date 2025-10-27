@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://ladderscene789"]
+
+[ext_resource type="Script" path="res://scripts/ladder.gd" id="1_ladder"]
+[ext_resource type="Texture2D" uid="uid://ladder123456" path="res://assets/ladder.svg" id="2_ladder_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ladder"]
+size = Vector2(32, 128)
+
+[node name="Ladder" type="Area2D"]
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("1_ladder")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_ladder_tex")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ladder")
+

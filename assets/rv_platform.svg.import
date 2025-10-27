@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ekn0l9zvx4ry6"
-path="res://.godot/imported/rv_platform.svg-ghi789.ctex"
+uid="uid://o84073newv8f"
+path="res://.godot/imported/rv_platform.svg-c99b3a53b27e991a852bb5454b6245b4.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/rv_platform.svg"
-dest_files=["res://.godot/imported/rv_platform.svg-ghi789.ctex"]
+dest_files=["res://.godot/imported/rv_platform.svg-c99b3a53b27e991a852bb5454b6245b4.ctex"]
 
 [params]
 

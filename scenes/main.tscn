@@ -1,7 +1,8 @@
-[gd_scene load_steps=4 format=3 uid="uid://dpvhcqgxjlr5a"]
+[gd_scene load_steps=5 format=3 uid="uid://dpvhcqgxjlr5a"]
 
 [ext_resource type="PackedScene" uid="uid://b7yxqwvn8h3xp" path="res://scenes/player.tscn" id="1_main"]
-[ext_resource type="PackedScene" uid="uid://crystalscene123" path="res://scenes/crystal.tscn" id="2_crystal"]
+[ext_resource type="PackedScene" path="res://scenes/crystal.tscn" id="2_crystal"]
+[ext_resource type="PackedScene" uid="uid://ladderscene789" path="res://scenes/ladder.tscn" id="3_ladder"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_platform"]
 size = Vector2(200, 20)
@@ -27,7 +28,7 @@ offset_left = -640.0
 offset_top = -10.0
 offset_right = 640.0
 offset_bottom = 10.0
-color = Color(0.76, 0.60, 0.42, 1)
+color = Color(0.76, 0.6, 0.42, 1)
 
 [node name="Platform1" type="StaticBody2D" parent="Platforms"]
 position = Vector2(400, 500)
@@ -36,6 +37,7 @@ collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform1"]
 shape = SubResource("RectangleShape2D_platform")
+one_way_collision = true
 
 [node name="Sprite" type="ColorRect" parent="Platforms/Platform1"]
 offset_left = -100.0
@@ -51,6 +53,7 @@ collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform2"]
 shape = SubResource("RectangleShape2D_platform")
+one_way_collision = true
 
 [node name="Sprite" type="ColorRect" parent="Platforms/Platform2"]
 offset_left = -100.0
@@ -66,6 +69,7 @@ collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform3"]
 shape = SubResource("RectangleShape2D_platform")
+one_way_collision = true
 
 [node name="Sprite" type="ColorRect" parent="Platforms/Platform3"]
 offset_left = -100.0
@@ -81,6 +85,7 @@ collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Platform4"]
 shape = SubResource("RectangleShape2D_platform")
+one_way_collision = true
 
 [node name="Sprite" type="ColorRect" parent="Platforms/Platform4"]
 offset_left = -100.0
@@ -104,7 +109,7 @@ offset_left = -10.0
 offset_top = -300.0
 offset_right = 10.0
 offset_bottom = 300.0
-color = Color(0.76, 0.60, 0.42, 1)
+color = Color(0.76, 0.6, 0.42, 1)
 
 [node name="RightWall" type="StaticBody2D" parent="Platforms"]
 position = Vector2(1230, 360)
@@ -121,7 +126,21 @@ offset_left = -10.0
 offset_top = -300.0
 offset_right = 10.0
 offset_bottom = 300.0
-color = Color(0.76, 0.60, 0.42, 1)
+color = Color(0.76, 0.6, 0.42, 1)
+
+[node name="Ladders" type="Node2D" parent="."]
+
+[node name="Ladder1" parent="Ladders" instance=ExtResource("3_ladder")]
+position = Vector2(450, 564)
+
+[node name="Ladder2" parent="Ladders" instance=ExtResource("3_ladder")]
+position = Vector2(750, 464)
+
+[node name="Ladder3" parent="Ladders" instance=ExtResource("3_ladder")]
+position = Vector2(350, 364)
+
+[node name="Ladder4" parent="Ladders" instance=ExtResource("3_ladder")]
+position = Vector2(950, 314)
 
 [node name="Crystals" type="Node2D" parent="."]
 
