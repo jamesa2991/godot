@@ -1,0 +1,55 @@
+<svg width="32" height="64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sword above head -->
+  <rect x="13" y="2" width="2" height="8" fill="#C0C0C0"/>
+  <polygon points="14,0 11,2 17,2" fill="#E0E0E0"/>
+  <rect x="12" y="8" width="4" height="2" fill="#8B4513"/>
+  
+  <!-- Pirate Hat -->
+  <ellipse cx="16" cy="14" rx="8" ry="3" fill="#000000"/>
+  <polygon points="10,14 22,14 19,10 13,10" fill="#000000"/>
+  
+  <!-- Head/Face -->
+  <circle cx="16" cy="20" r="6" fill="#FDBCB4"/>
+  
+  <!-- Eye patch -->
+  <rect x="12" y="19" width="5" height="3" rx="1" fill="#000000"/>
+  <line x1="12" y1="20" x2="8" y2="18" stroke="#000000" stroke-width="1"/>
+  <line x1="17" y1="20" x2="24" y2="18" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Good eye -->
+  <circle cx="19" cy="20" r="1.5" fill="#000000"/>
+  
+  <!-- Beard -->
+  <path d="M 12 23 Q 16 26 20 23" fill="#8B4513"/>
+  
+  <!-- Body/Shirt -->
+  <rect x="10" y="26" width="12" height="16" fill="#FF0000"/>
+  
+  <!-- Belt -->
+  <rect x="10" y="38" width="12" height="3" fill="#654321"/>
+  <rect x="15" y="38" width="2" height="3" fill="#FFD700"/>
+  
+  <!-- Arms -->
+  <rect x="6" y="28" width="4" height="12" fill="#FDBCB4"/>
+  <rect x="22" y="28" width="4" height="12" fill="#FDBCB4"/>
+  
+  <!-- Hands -->
+  <circle cx="8" cy="40" r="2" fill="#FDBCB4"/>
+  <circle cx="24" cy="26" r="2" fill="#FDBCB4"/>
+  
+  <!-- Pants/Legs -->
+  <rect x="11" y="41" width="4" height="14" fill="#000080"/>
+  <rect x="17" y="41" width="4" height="14" fill="#000080"/>
+  
+  <!-- Wooden Leg (right leg) -->
+  <rect x="17" y="55" width="4" height="9" fill="#8B4513"/>
+  <rect x="17" y="55" width="4" height="2" fill="#654321"/>
+  <rect x="17" y="59" width="4" height="2" fill="#654321"/>
+  
+  <!-- Normal Foot (left leg) -->
+  <ellipse cx="13" cy="57" rx="3" ry="2" fill="#000000"/>
+  
+  <!-- Wooden peg at bottom -->
+  <rect x="18" y="62" width="2" height="2" fill="#654321"/>
+</svg>
+
