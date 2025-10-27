@@ -18,8 +18,8 @@ collision_layer = 2
 collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/Ground"]
-shape = SubResource("RectangleShape2D_platform")
 scale = Vector2(6.4, 1)
+shape = SubResource("RectangleShape2D_platform")
 
 [node name="Sprite" type="ColorRect" parent="Platforms/Ground"]
 offset_left = -640.0
@@ -94,9 +94,9 @@ collision_layer = 2
 collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/LeftWall"]
-shape = SubResource("RectangleShape2D_platform")
 rotation = 1.5708
 scale = Vector2(3, 0.5)
+shape = SubResource("RectangleShape2D_platform")
 
 [node name="Sprite" type="ColorRect" parent="Platforms/LeftWall"]
 offset_left = -10.0
@@ -111,9 +111,9 @@ collision_layer = 2
 collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/RightWall"]
-shape = SubResource("RectangleShape2D_platform")
 rotation = 1.5708
 scale = Vector2(3, 0.5)
+shape = SubResource("RectangleShape2D_platform")
 
 [node name="Sprite" type="ColorRect" parent="Platforms/RightWall"]
 offset_left = -10.0
@@ -127,4 +127,3 @@ z_index = -1
 offset_right = 1280.0
 offset_bottom = 720.0
 color = Color(0.53, 0.73, 0.87, 1)
-
