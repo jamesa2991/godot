@@ -1,15 +1,17 @@
-# 🎮 Simple Godot Platformer
+# 🧪 Chemistry Quest
 
-A basic 2D platformer game built with Godot 4.2. Perfect for learning Godot game development!
+A totally legal chemistry-themed 2D platformer where you collect crystals for... research purposes! Built with Godot 4.2.
 
 ## ✨ Features
 
-- **Smooth Player Movement** - Left/Right movement with friction
+- **Hazmat Hero** - Play as a scientist in a yellow hazmat suit! 🧑‍🔬
+- **Crystal Collection** - Collect glowing green crystals (for science!) 💎
+- **Smooth Movement** - Left/Right movement with realistic physics
 - **Jump Mechanics** - Space bar to jump with realistic gravity
-- **Camera Follow** - Smooth camera that follows the player
-- **Multiple Platforms** - Jump between platforms to explore
-- **Collision System** - Proper physics and collision detection
-- **Walls & Boundaries** - Keep the player in the play area
+- **Desert Environment** - New Mexico-inspired sandy landscape 🏜️
+- **Bobbing Crystals** - Animated collectibles that bob up and down
+- **Camera Follow** - Smooth camera tracking
+- **Multiple Platforms** - Jump between platforms to collect all crystals
 
 ## 🎮 Controls
 

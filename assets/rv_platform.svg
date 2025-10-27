@@ -1,0 +1,28 @@
+<svg width="200" height="40" xmlns="http://www.w3.org/2000/svg">
+  <!-- RV/Mobile Lab Platform -->
+  <defs>
+    <linearGradient id="rvGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8DCC8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C4B5A0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- RV Body -->
+  <rect x="0" y="5" width="200" height="30" rx="3" fill="url(#rvGrad)" stroke="#8B7355" stroke-width="2"/>
+  
+  <!-- Stripe -->
+  <rect x="0" y="15" width="200" height="8" fill="#D2691E" opacity="0.6"/>
+  
+  <!-- Windows -->
+  <rect x="20" y="10" width="25" height="15" rx="2" fill="#87CEEB" opacity="0.5" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="60" y="10" width="25" height="15" rx="2" fill="#87CEEB" opacity="0.5" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="120" y="10" width="25" height="15" rx="2" fill="#87CEEB" opacity="0.5" stroke="#4A4A4A" stroke-width="1"/>
+  <rect x="160" y="10" width="25" height="15" rx="2" fill="#87CEEB" opacity="0.5" stroke="#4A4A4A" stroke-width="1"/>
+  
+  <!-- Wheels -->
+  <circle cx="40" cy="35" r="5" fill="#333333" stroke="#000000" stroke-width="1"/>
+  <circle cx="160" cy="35" r="5" fill="#333333" stroke="#000000" stroke-width="1"/>
+  <circle cx="40" cy="35" r="3" fill="#666666"/>
+  <circle cx="160" cy="35" r="3" fill="#666666"/>
+</svg>
+
