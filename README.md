@@ -6,6 +6,8 @@ A totally legal chemistry-themed 2D platformer where you collect crystals for...
 
 - **Hazmat Hero** - Play as a scientist in a yellow hazmat suit! 🧑‍🔬
 - **Crystal Collection** - Collect glowing green crystals (for science!) 💎
+- **Climbable Ladders** - Climb up and down wooden ladders! 🪜
+- **One-Way Platforms** - Jump up through platforms from below! 🔼
 - **Smooth Movement** - Left/Right movement with realistic physics
 - **Jump Mechanics** - Space bar to jump with realistic gravity
 - **Desert Environment** - New Mexico-inspired sandy landscape 🏜️
@@ -19,7 +21,8 @@ A totally legal chemistry-themed 2D platformer where you collect crystals for...
 |-----|--------|
 | `A` or `←` | Move Left |
 | `D` or `→` | Move Right |
-| `W`, `↑`, or `SPACE` | Jump |
+| `W`, `↑`, or `SPACE` | Jump / Climb Up (on ladder) |
+| `S` or `↓` | Climb Down (on ladder) |
 | `ESC` | Quit |
 
 ## 🚀 How to Run
